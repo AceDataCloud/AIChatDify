@@ -5,7 +5,7 @@ Dify Workflows can find saved Ace AI Dialogue conversations and reuse visible te
 ## Setup
 
 1. Install the plugin in your Dify workspace. The package supports Dify 1.17.1 and later.
-2. Open the plugin credentials page and add an [Ace Data Cloud application key](https://platform.acedata.cloud/console/applications) that is authorized for the conversations you intend to use. Paste the key without an authorization header or Bearer prefix.
+2. Open the plugin credentials page and add an [Ace Data Cloud application key](https://platform.acedata.cloud/console/applications) that is authorized for the conversations you intend to use. On the **General Application** card, if no key is shown, select **Create API Key**, then copy the key shown. For a separate key, use **Manage Keys → Create**. Paste the key without an authorization header or Bearer prefix.
 3. Add **List Saved Conversations** to find conversation IDs, or add **Read Saved Conversation** when a prior step already supplies an ID. Sample Workflow files are in the [source repository](https://github.com/AceDataCloud/AIChatDify/tree/main/examples).
 
 ## Tools
