@@ -120,9 +120,9 @@ class DialogueHistory:
             raise RuntimeError(
                 "Ace AI Dialogue returned an invalid response."
             ) from None
-        if not isinstance(data, dict):
-            raise RuntimeError("Ace AI Dialogue returned an invalid response.")
-        return data
+        if isinstance(data, dict):
+            return data
+        raise RuntimeError("Ace AI Dialogue returned an invalid response.")
 
     def list(self, offset: Any, limit: Any) -> dict:
         offset = integer(offset, "Offset", 0, 10000)
