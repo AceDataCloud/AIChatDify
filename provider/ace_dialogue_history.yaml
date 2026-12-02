@@ -1,0 +1,29 @@
+identity:
+  author: acedatacloud
+  name: ace_dialogue_history
+  label:
+    en_US: Ace AI Dialogue History
+    zh_Hans: Ace AI 对话历史
+  description:
+    en_US: List saved conversations and read visible text by conversation ID.
+    zh_Hans: 分页查看已保存的对话摘要，并按 ID 读取可见文本。
+  icon: icon.png
+  tags:
+    - productivity
+credentials_for_provider:
+  acedata_bearer_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Ace Data Cloud application key
+      zh_Hans: Ace Data Cloud 应用密钥
+    help:
+      en_US: Use an application key authorized for your own saved AI Dialogue conversations.
+      zh_Hans: 使用有权读取本人 AI 对话的应用密钥。
+    url: https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen
+extra:
+  python:
+    source: provider/ace_dialogue_history.py
+tools:
+  - tools/list_conversations.yaml
+  - tools/get_conversation.yaml
