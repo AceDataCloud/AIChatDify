@@ -1,5 +1,7 @@
 # Ace AI Dialogue History for Dify
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.1.1](https://github.com/AceDataCloud/AIChatDify/releases/tag/v0.1.1) and remains available for workspaces that allow local installation. Saved dialogue history reads existing conversations. New workflows can use the documented conversation API and must apply the same access boundaries and pagination.
+
 Dify Workflows can find saved Ace AI Dialogue conversations and reuse visible text from an existing conversation. Use this plugin for handoffs, follow-up reports, or connecting a saved conversation to another workflow step. It uses the [AI Dialogue v2 API](https://platform.acedata.cloud/documents/aichat2-conversations).
 
 ## Setup
